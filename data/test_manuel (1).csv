@@ -1,0 +1,161 @@
+texte,intent
+"ma nouvelle carte vient d'arriver, comment la mettre en service ?",activate_card
+"je viens de recevoir ma carte bancaire, que dois-je faire pour l'activer ?",activate_card
+activation de carte,activate_card
+comment rendre ma carte opérationnelle ?,activate_card
+"ma carte est arrivée par la poste mais elle ne marche pas encore, comment l'activer",activate_card
+"je pars en voyage en espagne, comment utiliser ma carte à l'étranger ?",activate_card_international_usage
+comment autoriser les paiements hors du pays avec ma carte,activate_card_international_usage
+ma carte est-elle utilisable à l'international et comment l'activer,activate_card_international_usage
+je veux payer par carte à l'étranger la semaine prochaine,activate_card_international_usage
+activer l'option paiement international,activate_card_international_usage
+"j'ai perdu mon portefeuille avec ma carte dedans, que faire ?",block_card
+on m'a volé ma carte bancaire,block_card
+je veux bloquer ma carte tout de suite,block_card
+"des achats suspects apparaissent sur ma carte, je veux la bloquer",block_card
+faire opposition sur ma carte,block_card
+"je ne veux plus de ma carte bancaire, comment la résilier ?",cancel_card
+comment supprimer ma carte de crédit,cancel_card
+je souhaite mettre fin à mon contrat de carte,cancel_card
+peut-on annuler une carte qu'on n'utilise pas,cancel_card
+résiliation de carte bancaire,cancel_card
+combien je paie par an pour ma carte ?,check_card_annual_fee
+quel est le prix annuel de la carte visa,check_card_annual_fee
+y a-t-il une cotisation annuelle pour la carte,check_card_annual_fee
+je veux connaître le tarif de ma carte par an,check_card_annual_fee
+ma carte coûte combien chaque année,check_card_annual_fee
+combien me reste-t-il sur ma carte ?,check_current_balance_on_card
+comment voir le solde de ma carte,check_current_balance_on_card
+je voudrais connaître mon solde disponible sur la carte,check_current_balance_on_card
+quel est le montant restant sur ma carte de crédit,check_current_balance_on_card
+vérifier le solde de ma carte bancaire,check_current_balance_on_card
+le distributeur n'a pas rendu ma carte,recover_swallowed_card
+ma carte est restée coincée dans la machine,recover_swallowed_card
+"l'automate a gardé ma carte, comment la récupérer",recover_swallowed_card
+carte avalée par le guichet automatique,recover_swallowed_card
+je n'arrive pas à récupérer ma carte restée dans le distributeur,recover_swallowed_card
+je veux voir mes dernières opérations,check_recent_transactions
+comment consulter l'historique de mon compte ?,check_recent_transactions
+quelles sont mes transactions récentes,check_recent_transactions
+où voir les mouvements de mon compte,check_recent_transactions
+je cherche le relevé de mes derniers paiements,check_recent_transactions
+je veux clôturer mon compte,close_account
+comment fermer mon compte bancaire définitivement ?,close_account
+je souhaite supprimer mon compte,close_account
+procédure pour résilier mon compte,close_account
+je ne veux plus de mon compte dans cette banque,close_account
+je voudrais ouvrir un compte chez vous,create_account
+comment créer un compte bancaire ?,create_account
+quels papiers pour ouvrir un compte,create_account
+"je veux devenir client de la banque, comment faire",create_account
+ouverture de compte,create_account
+quelle sorte de comptes existe-t-il dans votre banque,types_de_comptes
+"compte courant ou compte épargne, lequel est fait pour moi",types_de_comptes
+différences entre les comptes que vous offrez,types_de_comptes
+y a-t-il un compte spécial pour les étudiants,types_de_comptes
+à quoi servent les différents comptes,types_de_comptes
+"visa ou mastercard, quelle différence",types_de_cartes
+"carte de débit ou de crédit, laquelle prendre",types_de_cartes
+quelles sortes de cartes puis-je avoir,types_de_cartes
+à quoi sert une carte de crédit par rapport à une carte de débit,types_de_cartes
+présentez-moi les cartes disponibles,types_de_cartes
+je veux envoyer de l'argent à un ami,make_transfer
+comment effectuer un virement vers un autre compte ?,make_transfer
+faire un virement bancaire,make_transfer
+"je dois payer mon loyer par virement, comment faire",make_transfer
+comment transférer de l'argent à mon frère,make_transfer
+"j'ai fait un virement par erreur, puis-je l'annuler ?",cancel_transfer
+comment annuler un virement déjà envoyé,cancel_transfer
+je me suis trompé de bénéficiaire pour mon virement,cancel_transfer
+arrêter un virement en cours,cancel_transfer
+annulation de virement,cancel_transfer
+je veux mettre des espèces sur mon compte,depot_argent
+comment faire un dépôt à la banque ?,depot_argent
+où verser un chèque pour qu'il soit encaissé,depot_argent
+peut-on déposer de l'argent via un guichet automatique,depot_argent
+combien de temps pour que mon dépôt soit visible,depot_argent
+"je veux prendre de l'argent au distributeur, quelle limite ?",retrait_argent
+comment sortir des espèces de mon compte ?,retrait_argent
+jusqu'à combien puis-je retirer par jour,retrait_argent
+"retirer de l'argent à l'étranger, c'est possible",retrait_argent
+y a-t-il des frais quand je retire de l'argent,retrait_argent
+le distributeur ne m'a pas donné l'argent mais mon compte a été débité,dispute_ATM_withdrawal
+je ne reconnais pas un retrait fait sur mon compte,dispute_ATM_withdrawal
+un retrait d'argent apparaît alors que je n'ai rien retiré,dispute_ATM_withdrawal
+réclamation retrait distributeur,dispute_ATM_withdrawal
+le guichet a débité mon compte sans me donner les billets,dispute_ATM_withdrawal
+quels sont les frais de tenue de compte ?,check_fees
+combien coûtent les commissions bancaires,check_fees
+je voudrais la liste des tarifs de la banque,check_fees
+pourquoi on m'a prélevé des frais,check_fees
+y a-t-il des frais sur mon compte,check_fees
+je voudrais emprunter de l'argent,apply_for_loan
+comment obtenir un crédit à la consommation ?,apply_for_loan
+conditions pour demander un prêt,apply_for_loan
+je veux faire une demande de prêt personnel,apply_for_loan
+puis-je avoir un prêt pour acheter une voiture,apply_for_loan
+"je veux acheter une maison, comment obtenir un crédit immobilier ?",apply_for_mortgage
+demande de prêt immobilier,apply_for_mortgage
+quelles conditions pour un prêt pour acheter un appartement,apply_for_mortgage
+comment financer l'achat d'un logement avec la banque,apply_for_mortgage
+je cherche un crédit habitat,apply_for_mortgage
+je veux annuler ma demande de prêt,cancel_loan
+comment rembourser mon crédit en avance ?,cancel_loan
+résilier mon prêt personnel,cancel_loan
+"je ne veux plus de mon crédit, que faire",cancel_loan
+peut-on arrêter un prêt en cours,cancel_loan
+comment annuler mon prêt immobilier ?,cancel_mortgage
+je veux rembourser mon crédit immobilier par anticipation,cancel_mortgage
+résiliation de mon crédit habitat,cancel_mortgage
+peut-on mettre fin à un prêt pour la maison,cancel_mortgage
+je renonce à mon prêt immobilier,cancel_mortgage
+quand dois-je payer la prochaine échéance de mon prêt ?,check_loan_payments
+je veux voir les mensualités de mon crédit,check_loan_payments
+combien me reste-t-il à rembourser sur mon prêt,check_loan_payments
+consulter le calendrier de remboursement de mon crédit,check_loan_payments
+quel est le montant de mes échéances de prêt,check_loan_payments
+quelle est la mensualité de mon prêt immobilier ?,check_mortgage_payments
+où voir les paiements de mon crédit habitat,check_mortgage_payments
+combien reste-t-il à payer sur mon crédit immobilier,check_mortgage_payments
+date de la prochaine échéance de mon prêt pour la maison,check_mortgage_payments
+tableau d'amortissement de mon prêt immobilier,check_mortgage_payments
+où se trouve le distributeur le plus proche ?,find_ATM
+je cherche un guichet automatique près d'ici,find_ATM
+y a-t-il un distributeur de votre banque dans mon quartier,find_ATM
+localiser un distributeur automatique,find_ATM
+où trouver un distributeur ouvert la nuit,find_ATM
+où est l'agence la plus proche ?,find_branch
+quels sont les horaires d'ouverture de l'agence,find_branch
+adresse de votre agence en centre-ville,find_branch
+l'agence est-elle ouverte le samedi,find_branch
+je cherche une agence bancaire près de chez moi,find_branch
+comment contacter le service client ?,customer_service
+quel est le numéro du support de la banque,customer_service
+je veux joindre votre service clientèle,customer_service
+comment vous écrire pour une réclamation,customer_service
+horaires du service client,customer_service
+je veux parler à une vraie personne,human_agent
+passez-moi un conseiller s'il vous plaît,human_agent
+je préfère discuter avec un agent humain,human_agent
+peut-on me mettre en relation avec un employé de la banque,human_agent
+"ce robot ne m'aide pas, je veux un conseiller",human_agent
+j'ai oublié mon mot de passe,get_password
+comment récupérer mon mot de passe ?,get_password
+"je n'arrive plus à me connecter, mot de passe perdu",get_password
+mot de passe oublié de mon espace bancaire,get_password
+réinitialiser mon mot de passe,get_password
+comment créer un mot de passe pour mon compte en ligne ?,set_up_password
+je veux changer mon mot de passe,set_up_password
+configurer un nouveau mot de passe,set_up_password
+comment modifier mon mot de passe de connexion,set_up_password
+je dois définir un mot de passe pour mon espace client,set_up_password
+quel est le meilleur restaurant de la ville,hors_sujet
+peux-tu me dire la météo de demain,hors_sujet
+explique-moi comment fonctionne un moteur,hors_sujet
+qui a inventé internet,hors_sujet
+"je m'ennuie, raconte-moi quelque chose",hors_sujet
+comment bien réviser pour un examen,hors_sujet
+quelle est la distance entre la terre et la lune,hors_sujet
+donne-moi un conseil pour apprendre l'anglais,hors_sujet
+où acheter des chaussures de sport,hors_sujet
+quel est ton sport préféré,hors_sujet

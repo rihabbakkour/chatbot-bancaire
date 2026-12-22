@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+models/distilcamembert_intents_v3/
+
+models/distilcambert_intents_v3-20261218T211324Z-1-001.zip
+
+models/distilcambert_intents_v3-20261218T211324Z-1-001.zip
+models/distilcamembert_intents_v3-20261218T211324Z-1-001.zip

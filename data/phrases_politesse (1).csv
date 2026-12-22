@@ -1,0 +1,91 @@
+texte,intent
+bonjour,salutation
+bonsoir,salutation
+salut,salutation
+coucou,salutation
+hello,salutation
+salam,salutation
+bonjour à vous,salutation
+bonsoir à tous,salutation
+salut à toi,salutation
+"bonjour, comment allez-vous",salutation
+"bonjour, vous êtes là",salutation
+"bonjour, j'ai besoin d'aide",salutation
+"bonsoir, j'ai une question",salutation
+"salut, tu peux m'aider",salutation
+"hello, quelqu'un peut m'aider",salutation
+bonjour madame,salutation
+bonjour monsieur,salutation
+"bonne journée à vous, bonjour",salutation
+"coucou, vous êtes là",salutation
+"salut, ça va",salutation
+bonjour assistant,salutation
+"bonjour, je suis nouveau ici",salutation
+hey bonjour,salutation
+allô,salutation
+"bonjour, est-ce que vous pouvez m'aider",salutation
+"bonsoir, vous êtes disponible",salutation
+salut le bot,salutation
+"hello, bonjour",salutation
+re-bonjour,salutation
+bonjour tout le monde,salutation
+merci,remerciement
+merci beaucoup,remerciement
+merci bien,remerciement
+super merci,remerciement
+un grand merci,remerciement
+je vous remercie,remerciement
+merci pour votre aide,remerciement
+merci pour l'info,remerciement
+"merci, c'est très clair",remerciement
+"merci, c'est parfait",remerciement
+"c'est parfait, merci",remerciement
+"génial, merci",remerciement
+"top, merci",remerciement
+merci infiniment,remerciement
+merci mille fois,remerciement
+"merci, ça m'a beaucoup aidé",remerciement
+merci pour votre réponse,remerciement
+je te remercie,remerciement
+merci à vous,remerciement
+thanks,remerciement
+ok merci,remerciement
+"d'accord, merci",remerciement
+"très bien, merci",remerciement
+"excellent, merci beaucoup",remerciement
+"merci, j'ai ce qu'il me faut",remerciement
+"c'est gentil, merci",remerciement
+merci pour les explications,remerciement
+"merci, vous m'avez bien aidé",remerciement
+"parfait, je vous remercie",remerciement
+"merci, tout est clair",remerciement
+au revoir,au_revoir
+à bientôt,au_revoir
+à la prochaine,au_revoir
+bonne journée,au_revoir
+bonne soirée,au_revoir
+bonne nuit,au_revoir
+"salut, à plus",au_revoir
+à plus tard,au_revoir
+à demain,au_revoir
+adieu,au_revoir
+"je m'en vais, au revoir",au_revoir
+"je dois partir, au revoir",au_revoir
+bye,au_revoir
+bye bye,au_revoir
+ciao,au_revoir
+à très bientôt,au_revoir
+au revoir et merci,au_revoir
+bonne continuation,au_revoir
+je te dis à bientôt,au_revoir
+"je vous quitte, bonne journée",au_revoir
+"c'est tout, au revoir",au_revoir
+"ce sera tout, bonne journée",au_revoir
+"je n'ai plus de questions, au revoir",au_revoir
+"fin de la conversation, au revoir",au_revoir
+"je ferme, à bientôt",au_revoir
+bonne fin de journée,au_revoir
+"au revoir, à la prochaine fois",au_revoir
+tchao,au_revoir
+passez une bonne soirée,au_revoir
+"je te laisse, à plus",au_revoir

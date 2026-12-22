@@ -1,0 +1,28 @@
+{
+  "validation": {
+    "accuracy": 0.9987,
+    "precision_macro": 0.9988,
+    "recall_macro": 0.9987,
+    "f1_macro": 0.9987,
+    "n": 769
+  },
+  "test": {
+    "accuracy": 0.9974,
+    "precision_macro": 0.9974,
+    "recall_macro": 0.9974,
+    "f1_macro": 0.9974,
+    "n": 770
+  },
+  "test_manuel": {
+    "accuracy": 0.9812,
+    "precision_macro": 0.9839,
+    "recall_macro": 0.9806,
+    "f1_macro": 0.9804,
+    "n": 160
+  },
+  "seuil_confiance": 0.7,
+  "seuil_0_7": {
+    "questions_traitees": 0.96,
+    "exactitude": 0.993
+  }
+}
