@@ -1,13 +1,13 @@
 {
   "modele": "cmarkea/distilcamembert-base",
   "licence": "MIT",
-  "nb_intentions": 34,
+  "nb_intentions": 36,
   "max_len": 48,
   "epochs": 4,
   "batch_size": 32,
   "learning_rate": 5e-05,
   "optimiseur": "AdamW",
-  "taille_entrainement": 7826,
-  "parametres": 68120866,
-  "dossier_modele": "distilcamembert_intents_v3"
+  "taille_entrainement": 8312,
+  "parametres": 68122404,
+  "dossier_modele": "distilcamembert_intents_v4"
 }

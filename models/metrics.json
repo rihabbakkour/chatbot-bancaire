@@ -1,28 +1,29 @@
 {
   "validation": {
-    "accuracy": 0.9987,
-    "precision_macro": 0.9988,
-    "recall_macro": 0.9987,
-    "f1_macro": 0.9987,
+    "accuracy": 0.9935,
+    "precision_macro": 0.9943,
+    "recall_macro": 0.9935,
+    "f1_macro": 0.9935,
     "n": 769
   },
   "test": {
-    "accuracy": 0.9974,
-    "precision_macro": 0.9974,
-    "recall_macro": 0.9974,
-    "f1_macro": 0.9974,
+    "accuracy": 0.9961,
+    "precision_macro": 0.9976,
+    "recall_macro": 0.9961,
+    "f1_macro": 0.9968,
     "n": 770
   },
   "test_manuel": {
-    "accuracy": 0.9812,
-    "precision_macro": 0.9839,
-    "recall_macro": 0.9806,
-    "f1_macro": 0.9804,
+    "accuracy": 0.975,
+    "precision_macro": 0.9785,
+    "recall_macro": 0.9742,
+    "f1_macro": 0.9739,
     "n": 160
   },
   "seuil_confiance": 0.7,
   "seuil_0_7": {
-    "questions_traitees": 0.96,
-    "exactitude": 0.993
-  }
+    "questions_traitees": 0.988,
+    "exactitude": 0.981
+  },
+  "note": "Précision, rappel et F1 : moyenne macro sur les intentions présentes dans chaque jeu."
 }

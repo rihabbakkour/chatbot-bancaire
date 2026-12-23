@@ -46,7 +46,7 @@
   },
   "check_current_balance_on_card": {
     "categorie": "Cartes",
-    "reponse": "Le solde disponible d'une carte se consulte dans l'application de la banque, à un distributeur automatique ou en agence. Ce chatbot est une simulation et n'a pas accès à vos comptes."
+    "reponse": "Le solde de votre compte ou de votre carte se consulte dans l'application de la banque (rubrique « Mes comptes »), à un distributeur automatique, par SMS si votre banque propose ce service, ou en agence. Ce chatbot est une simulation et n'a pas accès à vos comptes."
   },
   "recover_swallowed_card": {
     "categorie": "Cartes",
@@ -135,5 +135,13 @@
   "au_revoir": {
     "categorie": "Politesse",
     "reponse": "Au revoir et à bientôt ! Je reste disponible si vous avez besoin d'aide."
+  },
+  "code_pin": {
+    "categorie": "Cartes",
+    "reponse": "Si vous avez oublié ou voulez changer le code PIN de votre carte, passez par l'application de votre banque (rubrique « Mes cartes »), un distributeur automatique de votre banque ou votre agence. Un nouveau code peut aussi être envoyé par courrier sécurisé. Ne communiquez jamais votre code PIN à quelqu'un, même à un chatbot ou à un conseiller au téléphone."
+  },
+  "commander_carte": {
+    "categorie": "Cartes",
+    "reponse": "Pour commander une nouvelle carte, utilisez l'application de votre banque (rubrique « Mes cartes », puis « Commander une carte »), ou rendez-vous en agence avec une pièce d'identité. La carte arrive généralement par courrier sous quelques jours ouvrés, et son code vous est communiqué séparément. Ce chatbot est une simulation : il ne passe aucune commande réelle."
   }
 }

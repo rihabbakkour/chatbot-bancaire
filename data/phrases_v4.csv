@@ -1,0 +1,82 @@
+texte,intent
+j'ai oublié mon code pin,code_pin
+j'ai oublié le code pin de ma carte,code_pin
+je ne me souviens plus de mon code pin,code_pin
+comment récupérer mon code pin,code_pin
+comment retrouver mon code secret,code_pin
+je veux changer mon code pin,code_pin
+comment modifier le code pin de ma carte,code_pin
+changer mon code secret,code_pin
+je voudrais modifier mon code confidentiel,code_pin
+mon code pin est bloqué,code_pin
+comment obtenir un nouveau code pin,code_pin
+je n'arrive plus à me rappeler le code de ma carte,code_pin
+où changer le code de ma carte,code_pin
+je veux un nouveau code secret pour ma carte,code_pin
+"code pin oublié, que faire",code_pin
+comment réinitialiser mon code pin,code_pin
+mon code pin ne fonctionne plus,code_pin
+pouvez-vous m'aider avec mon code pin,code_pin
+comment définir un nouveau code pin,code_pin
+j'ai perdu le courrier avec mon code pin,code_pin
+je ne retrouve plus le code de ma carte bancaire,code_pin
+modifier mon code confidentiel de carte,code_pin
+comment changer mon pin au distributeur,code_pin
+comment puis-je changer le code de ma carte,code_pin
+j'aimerais personnaliser mon code pin,code_pin
+quelle est la procédure pour changer mon code pin,code_pin
+code secret de ma carte oublié,code_pin
+je veux modifier mon code pin depuis l'application,code_pin
+"mon code secret est compromis, je veux le changer",code_pin
+demande de nouveau code pin,code_pin
+je souhaite récupérer le code de ma carte,code_pin
+mon code carte ne marche pas,code_pin
+comment commander une nouvelle carte,commander_carte
+je veux commander une carte bancaire,commander_carte
+je voudrais une nouvelle carte,commander_carte
+comment obtenir une carte bancaire,commander_carte
+je souhaite demander une carte de débit,commander_carte
+demande de carte de crédit,commander_carte
+comment faire une demande de carte,commander_carte
+je veux une carte visa,commander_carte
+je voudrais commander une carte mastercard,commander_carte
+puis-je avoir une deuxième carte,commander_carte
+comment recevoir ma première carte bancaire,commander_carte
+je veux commander une carte supplémentaire pour mon conjoint,commander_carte
+"je n'ai pas de carte, comment en avoir une",commander_carte
+où demander une carte bancaire,commander_carte
+commander une carte de paiement,commander_carte
+je veux souscrire à une carte bancaire,commander_carte
+comment demander le renouvellement de ma carte,commander_carte
+"ma carte expire bientôt, comment en commander une autre",commander_carte
+je voudrais une carte pour mon enfant,commander_carte
+comment ouvrir une demande de nouvelle carte,commander_carte
+combien de temps pour recevoir une nouvelle carte,commander_carte
+je cherche à commander une carte prépayée,commander_carte
+comment obtenir une carte gold,commander_carte
+je veux faire une demande de carte en ligne,commander_carte
+j'aimerais obtenir une carte internationale,commander_carte
+commande de carte bancaire,commander_carte
+"mon ancienne carte est abîmée, je veux en commander une nouvelle",commander_carte
+peut-on demander une carte à distance,commander_carte
+quelles démarches pour avoir une carte bancaire,commander_carte
+comment consulter le solde de mon compte,check_current_balance_on_card
+quel est le solde de mon compte,check_current_balance_on_card
+je veux connaître mon solde,check_current_balance_on_card
+comment voir mon solde,check_current_balance_on_card
+combien d'argent reste-t-il sur mon compte,check_current_balance_on_card
+comment vérifier le solde de mon compte courant,check_current_balance_on_card
+où voir mon solde bancaire,check_current_balance_on_card
+solde de mon compte,check_current_balance_on_card
+je voudrais savoir combien j'ai sur mon compte,check_current_balance_on_card
+consulter mon solde en ligne,check_current_balance_on_card
+comment connaître mon solde par sms,check_current_balance_on_card
+puis-je voir mon solde dans l'application,check_current_balance_on_card
+afficher le solde de mon compte,check_current_balance_on_card
+comment savoir combien il me reste sur mon compte,check_current_balance_on_card
+vérifier mon solde,check_current_balance_on_card
+quel est mon solde disponible,check_current_balance_on_card
+je veux voir le solde de mon compte épargne,check_current_balance_on_card
+consulter le solde de mon compte depuis mon téléphone,check_current_balance_on_card
+donne-moi mon solde,check_current_balance_on_card
+comment avoir le solde de mon compte au distributeur,check_current_balance_on_card

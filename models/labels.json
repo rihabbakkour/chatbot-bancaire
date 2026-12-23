@@ -16,6 +16,8 @@
   "check_mortgage_payments",
   "check_recent_transactions",
   "close_account",
+  "code_pin",
+  "commander_carte",
   "create_account",
   "customer_service",
   "depot_argent",
